@@ -54,7 +54,7 @@ window.SEASON = {
       tag: "월–토 상시 수강등록",
       teacher: "모든 AP 과목 뉴튼 오프라인 수업 · 온라인 ZOOM 수업 (소수그룹, 과외상담)",
       schedule: [
-        { label: "AP Biology · Chemistry", time: "제이미 Kim · 임성택 선생님" },
+        { label: "AP Biology · Chemistry", time: "제이미 Kim · 임성택 · 조은비 선생님" },
         { label: "AP US · World History", time: "송기영 선생님" },
         { label: "AP Economics", time: "Micro / Macro · 이준희 · 이가영 선생님" },
         { label: "AP Physics", time: "Physics 1 · Physics C: Mechanics · 김광희 · 양준영 선생님" },

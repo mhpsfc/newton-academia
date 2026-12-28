@@ -19,8 +19,8 @@ window.SEASON = {
   subtitle: "ENGLISH · MATH · AP · 국제학교 GPA 관리 · 입학준비",
   period: "2026. 12. 21 – 2027. 1. 15 · 4주 집중",
   location: "뉴튼어학원 현장 수업 · 온라인 ZOOM 수업",
-  poster: "assets/img/season/2026-winter.jpg",
-  posterFull: "assets/img/season/2026-winter-full.jpg",
+  poster: "assets/img/season/2026-winter-v2.jpg",
+  posterFull: "assets/img/season/2026-winter-v2-full.jpg",
 
   classes: [
     {
